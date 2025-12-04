@@ -1,0 +1,311 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFFDD0; /* Soft Yellow */
+    color: #333;
+}
+
+.navbar {
+    background-color: #FDFD96 !important; /* Lighter Soft Yellow for Navbar */
+    box-shadow: 0 2px 4px rgba(0,0,0,.08);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #5F9EA0 !important; /* Banana Leaf Green */
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #5F9EA0 !important; /* Banana Leaf Green */
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #4CAF50 !important; /* Slightly darker green on hover */
+}
+
+.btn-primary {
+    background-color: #5F9EA0; /* Banana Leaf Green */
+    border-color: #5F9EA0;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #4CAF50; /* Slightly darker green on hover */
+    border-color: #4CAF50;
+}
+
+.hero-section {
+    background-color: #FFFDD0; /* Reverted to yellow background */
+    /* To add banana and chocolate splashes, you can use multiple background images.
+       Example:
+       background-image: url('../images/banana_splash.png'), url('../images/chocolate_splash.png');
+       background-position: top left, bottom right; /* Example positions */
+       background-repeat: no-repeat, no-repeat;
+       background-size: 25% auto, 20% auto; /* Example responsive sizes */
+    */
+    background-size: cover; /* Keep cover for overall background if a single image is used */
+    color: #333;
+    padding: 100px 0;
+    text-align: center;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 56px; /* Adjust for fixed navbar height */
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #9DC183; /* Sage green for LUMPIEZ */
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    color: #4A2C2A; /* Dark brown for the description */
+    margin-bottom: 30px;
+}
+
+.content-wrapper {
+    min-height: calc(100vh - 150px); /* Adjust based on footer height */
+    padding-top: 20px;
+}
+
+footer {
+    background-color: #FDFD96 !important; /* Lighter Soft Yellow for Footer */
+    color: #5F9EA0;
+}
+
+footer a {
+    color: #5F9EA0 !important;
+}
+
+footer a:hover {
+    color: #4CAF50 !important;
+}
+
+/* Carousel styling */
+.carousel-item img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* Style for carousel captions to make text clearer */
+.carousel-caption {
+    color: black; /* Set font color to black */
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.7); /* Add text shadow for better readability */
+}
+
+/* Product card styling */
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #5F9EA0;
+    font-weight: 600;
+}
+
+.card-text {
+    color: #666;
+}
+
+.price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #FFD700; /* Gold for price */
+}
+
+/* Order tracking */
+.progress-bar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    position: relative;
+}
+
+.progress-bar-container .step {
+    text-align: center;
+    flex: 1;
+    position: relative;
+}
+
+.progress-bar-container .step .icon {
+    width: 50px;
+    height: 50px;
+    background-color: #eee;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px auto;
+    font-size: 1.5rem;
+    color: #888;
+    z-index: 1;
+    position: relative;
+}
+
+.progress-bar-container .step.active .icon {
+    background-color: #5F9EA0;
+    color: white;
+}
+
+.progress-bar-container .step .label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.progress-bar-container .step.active .label {
+    font-weight: 600;
+    color: #5F9EA0;
+}
+
+.progress-bar-container .line {
+    position: absolute;
+    top: 25px; /* Half of icon height */
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: #eee;
+    z-index: 0;
+}
+
+.progress-bar-container .line-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: #5F9EA0;
+    width: 0%; /* Controlled by JS */
+    transition: width 0.5s ease-in-out;
+}
+
+.progress-bar-container .step:first-child .line { left: 50%; }
+.progress-bar-container .step:last-child .line { right: 50%; }
+.progress-bar-container .step:first-child .line-fill { left: 50%; }
+.progress-bar-container .step:last-child .line-fill { right: 50%; }
+
+/* Custom styles for black carousel arrows */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-image: none; /* Remove default Bootstrap SVG */
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+}
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* Floating Admin Login Icon */
+.admin-login-float {
+    position: fixed;
+    bottom: 30px; /* Increased from 20px */
+    right: 30px;  /* Changed from left to right */
+    z-index: 1060; /* Increased from 1050 */
+}
+.admin-login-float .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px; /* Increased size */
+    height: 70px; /* Increased size */
+    font-size: 2rem; /* Increased icon size */
+    background-color: #5F9EA0; /* Ensure it has a background */
+    border-color: #5F9EA0;
+    transition: all 0.3s ease-in-out; /* Added transition for hover effect */
+}
+.admin-login-float .btn:hover {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+    transform: scale(1.1); /* Added subtle hover effect */
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.6); /* Added glow effect */
+}
+
+/*
+==============================================
+Admin Authentication Pages (Login & Register)
+==============================================
+*/
+body.admin-auth {
+    background-color: #f0f2f5; /* A soft, neutral grey */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.auth-card {
+    border: none;
+    border-radius: 1rem; /* Softer corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px; /* Limit the width on larger screens */
+}
+
+.auth-card .card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* A modern purple/blue gradient */
+    color: white;
+    border-bottom: none;
+    padding: 1.5rem;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.auth-card .card-header h2 {
+    font-weight: 600;
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.auth-card .card-body {
+    padding: 2rem;
+}
+
+.auth-card .form-control {
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ced4da;
+}
+
+.auth-card .form-control:focus {
+    border-color: #8b9ff1;
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.25);
+}
+
+.auth-card .btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 0.75rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: white; /* Ensure text is white */
+}
+
+.auth-card .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    color: white; /* Ensure text remains white on hover */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Keep gradient on hover */
+    border: none;
+}
+

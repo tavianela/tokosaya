@@ -1,0 +1,112 @@
+Website ini harus memiliki tampilan estetik, cerah, dan menggugah selera, dengan warna utama kuning lembut dan hijau daun pisang, serta font yang playful namun tetap elegan.
+
+🏠 Halaman Utama
+
+Hero section dengan foto lumpia pisang yang menggoda dan tagline:
+
+“LUMPIEZ — Lumpia Pisang Maniez 🍌🍫”
+
+Tombol "Pesan Sekarang" langsung mengarah ke menu produk.
+
+Carousel promosi (diskon, paket hemat, varian baru, dll).
+
+🍌 Menu Produk
+
+Daftar semua varian lumpia dengan foto, deskripsi, dan harga.
+
+Fitur pilih jumlah, topping tambahan, dan catatan khusus (misal: “tambah keju ekstra”).
+
+Tombol “Tambah ke Keranjang”.
+
+🛒 Keranjang & Checkout
+
+Ringkasan pesanan (produk, jumlah, total harga).
+
+Formulir alamat pengiriman, nomor WhatsApp, dan metode pembayaran (COD, e-wallet, transfer).
+
+Tombol “Pesan Sekarang” untuk mengonfirmasi.
+
+🚚 Pengantaran & Notifikasi
+
+Setelah pesanan dikonfirmasi, sistem menampilkan status pesanan:
+
+✅ Pesanan diterima
+
+👩‍🍳 Sedang dibuat
+
+🚴‍♂️ Dalam pengantaran
+
+🍴 Selesai
+
+Kirim notifikasi otomatis via WhatsApp atau email ke pelanggan setiap kali status berubah.
+Contoh pesan WhatsApp:
+
+“Halo, pesanan Lumpiez kamu sedang dalam perjalanan nih! Siap-siap yaa, wangi lumpia pisang maniez udah deket 🍌✨”
+
+📦 Dashboard Admin
+
+Fitur untuk admin mengelola pesanan, stok, harga, dan status pengantaran.
+
+Statistik penjualan harian/mingguan.
+
+⭐ Fitur Tambahan
+
+Kolom testimoni pelanggan dengan foto & rating bintang.
+
+Tombol “Hubungi Kami” (WhatsApp & Instagram).
+
+Responsif untuk tampilan mobile.
+
+Setelah pelanggan memesan, tampilkan halaman “Lacak Pesanan” dengan desain seperti Shopee:
+
+Progress bar horizontal dengan ikon dan label status berikut:
+
+🧾 Pesanan Diterima
+(Pesanan kamu sudah kami terima!)
+
+📦 Sedang Dikemas
+(Tim dapur kami lagi bungkus lumpiamu nih 🍌)
+
+🚚 Dikirim
+(Pesananmu sedang diantar oleh kurir.)
+
+✅ Selesai
+(Pesananmu sudah sampai. Selamat menikmati!)
+
+🔔 Fitur tambahan:
+
+Update status otomatis oleh admin di dashboard.
+
+Pelanggan menerima notifikasi WhatsApp/email setiap kali status berubah:
+
+“Pesanan kamu sekarang Sedang Dikirim! Siap-siap nikmatin Lumpiez yang maniez 🍫✨”
+
+Animasi progres bar berjalan otomatis sesuai status.
+
+Tombol “Lihat Detail Pesanan” menampilkan:
+
+Nomor resi (jika ada)
+
+Estimasi waktu pengiriman
+
+Lokasi terakhir kurir (jika integrasi GPS aktif)
+
+⚙️ Dashboard Admin
+
+Daftar pesanan pelanggan dengan filter (baru, dikemas, dikirim, selesai).
+
+Tombol untuk ubah status pesanan.
+
+Statistik penjualan harian dan varian terlaris.
+
+Pengaturan stok dan harga produk.
+
+⭐ Fitur Tambahan
+
+Kolom ulasan pelanggan + rating bintang.
+
+Tombol WhatsApp floating untuk chat langsung.
+
+Integrasi media sosial (Instagram, TikTok).
+
+Mode responsif untuk mobile dan tablet.
