@@ -5,7 +5,7 @@ body {
 }
 
 .navbar {
-    background-color: #FDFD96 !important; /* Lighter Soft Yellow for Navbar */
+    background-color: #fdba96 !important; /* Lighter Soft Yellow for Navbar */
     box-shadow: 0 2px 4px rgba(0,0,0,.08);
 }
 
@@ -26,7 +26,7 @@ body {
 }
 
 .btn-primary {
-    background-color: #5F9EA0; /* Banana Leaf Green */
+    background-color: #f2f8f8; /* Banana Leaf Green */
     border-color: #5F9EA0;
     font-weight: 600;
 }
@@ -45,7 +45,7 @@ body {
        background-repeat: no-repeat, no-repeat;
        background-size: 25% auto, 20% auto; /* Example responsive sizes */
     */
-    background-size: cover; /* Keep cover for overall background if a single image is used */
+    background-size; cover; /* Keep cover for overall background if a single image is used */
     color: #333;
     padding: 100px 0;
     text-align: center;
