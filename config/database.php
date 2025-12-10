@@ -8,7 +8,7 @@ error_reporting(E_ALL); // Still report all errors, but they will be logged, not
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root'); // Default XAMPP user
 define('DB_PASS', '');     // Default XAMPP password
-define('DB_NAME', 'lumpiez_db'); // Updated to lumpiez_db
+define('DB_NAME', 'psas_db'); // Updated to lumpiez_db
 
 // Attempt to connect to MySQL database
 try {
